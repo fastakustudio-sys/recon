@@ -1,0 +1,12 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.52f1
+CRC: 3960784517
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: gun
+      Dependencies: {}
+    Info_1:
+      Name: map
+      Dependencies: {}

@@ -1,0 +1,55 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.52f1
+CRC: 1796226056
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: bfb399dc15b31aa1827f95f7052d4945
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 97596d5455f3bffa4e36e700fffd7175
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: a4c22258db48068311dd54f7cf9d599a
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+- Class: 82
+  Script: {instanceID: 0}
+- Class: 83
+  Script: {instanceID: 0}
+- Class: 96
+  Script: {instanceID: 0}
+- Class: 114
+  Script: {fileID: 11500000, guid: d94780aa9e837d04f9b225851664d0cc, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: a14684f2b7292df429835dc8e5d59296, type: 3}
+- Class: 114
+  Script: {fileID: 11500000, guid: 746c285d4e3988c408f5bd5c8c39275f, type: 3}
+- Class: 115
+  Script: {instanceID: 0}
+- Class: 198
+  Script: {instanceID: 0}
+- Class: 199
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/MFPS/sks/m14.prefab
+Dependencies: []
